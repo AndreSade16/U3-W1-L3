@@ -3,7 +3,11 @@ import BookstoreNavbar from "../components/BookstoreNavbar";
 import BookstoreFooter from "../components/BookstoreFooter";
 import Welcome from "../components/Welcome";
 import { Container } from "react-bootstrap";
-import AllTheBooks from "../components/AllTheBooks";
+import BookList from "../components/BookList";
+import horror from "../public/horror.json";
+import fantasy from "../public/fantasy.json";
+import history from "../public/history.json";
+import romance from "../public/romance.json";
 
 function App() {
   return (
@@ -20,7 +24,10 @@ function App() {
           alertClassName="w-75 mt-2 text-light border-white"
           alertMessage="Welcome to the Bookstore!"
         />
-        <AllTheBooks />
+        <BookList array={horror.slice(0, 10)} />
+        <BookList array={fantasy.slice(0, 10)} />
+        <BookList array={history.slice(0, 10)} />
+        <BookList array={romance.slice(0, 10)} />
       </main>
       <footer>
         <BookstoreFooter />
